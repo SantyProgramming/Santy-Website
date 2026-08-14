@@ -58,8 +58,8 @@ export default function ProjectAside({ projectData, handleItemPull }) {
             </div>
             <div className={styles.asideInstructions}>
                 <h2><Icons.HandIndex /> Instructions</h2>
-                <p>Drag an item to the list to the right to select it</p>
-                <p>Drag up and down to scroll through the list</p>
+                <p>Drag an item from the list to the right to select it</p>
+                <p>Drag up and down or use the scrollwheel to scroll through the list</p>
             </div>
             <div className={styles.buttonContainer}>
                 {
